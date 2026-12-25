@@ -1,0 +1,18 @@
+# Ignore everything, then allow only code and its documentation
+*
+!*/
+!*.py
+!*.ipynb
+!.gitignore
+!/README.md
+!/SETUP.md
+!/METHODS.md
+
+# Never include these, even if they contain allowed file types
+/anrf-aise-hack-2026-round-1-sar-crop-mapping-challenge/
+cache/
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env*
